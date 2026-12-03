@@ -10,7 +10,7 @@ This project was developed as part of my Frontend Developer education at Futureg
 
 ## Live Demo
 
-[Play Bug Hunt](My GITHUB-PAGES-LINK)
+[Play Bug Hunt](https://swagatika-p.github.io/bug-hunt-game/)
 
 ## How to Play
 
