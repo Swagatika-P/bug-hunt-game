@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bug-Hunt-Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <header class="game-header">
+      <h1>
+        <img src="./assets/images/ladybug.svg" alt="Cartoon ladybug" />
+        <span class="title-white">Bug Hunt:</span>
+        <span class="title-cyan">Save Your System</span>
+      </h1>
+      <p>8 Files. 3 Scans. 1 Hidden Bug.</p>
+    </header>
+    <main class="game-container">
+      <section class="game-status">
+        <div class="health-status">
+          <p>System Health</p>
+
+          <div class="health-indicator">
+            <span id="health-value">100%</span>
+          </div>
+
+          <div class="health-bar">
+            <div id="health-progress"></div>
+          </div>
+        </div>
+
+        <div class="scans-status">
+          <p>Scans Left</p>
+          <span id="scans-value">3</span>
+        </div>
+      </section>
+
+      <!-- File selection section -->
+      <section class="file-section">
+        <h2>Choose a File to Scan</h2>
+        <p>One of these files contains a hidden bug. Choose carefully!</p>
+
+        <div id="file-container" class="file-grid"></div>
+      </section>
+      <p id="scan-feedback"></p>
+      <div class="restart-container">
+        <button id="restart-btn" type="button">
+          <span class="restart-icon" aria-hidden="true">↻</span>
+          Restart Game
+        </button>
+      </div>
+    </main>
+    <!-- Game result modal -->
+    <div id="result-modal" class="result-modal hidden">
+      <div class="modal-content">
+        <span id="result-icon"></span>
+
+        <h2 id="result-title"></h2>
+
+        <p id="result-message"></p>
+        <div id="show-hidden-bug-file" class="bug-reveal hidden">
+          <p>The bug was hiding in:</p>
+          <span id="bug-file-name"></span>
+        </div>
+
+        <button id="play-again-btn" type="button">Play Again</button>
+      </div>
+    </div>
+  </body>
+</html>
